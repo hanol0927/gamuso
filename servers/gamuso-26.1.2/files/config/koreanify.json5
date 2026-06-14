@@ -1,0 +1,18 @@
+{
+  // 명령어 관련 설정 카테고리
+  "command": {
+    // 커맨드 탭 자동완성에서 한글 입력 전용 모드
+    // true (기본값): 입력에 한글이 포함된 경우에만 한글/초성 매칭을 적용합니다.
+    // false: 영문 입력에도 substring 매칭을 적용합니다. (/mode → /gamemode 등)
+    // values: true / false
+    "command_search_korean_only": true
+  },
+  // 입력 관련 설정 카테고리
+  "input": {
+    // Windows IME 전각 전환 방지
+    // true (기본값): Windows에서 IME가 전각 모드로 전환되면 즉시 반각 모드로 되돌립니다.
+    // false: 운영체제/IME의 전각/반각 전환을 그대로 둡니다.
+    // values: true / false
+    "prevent_windows_fullwidth_switching": true
+  }
+}

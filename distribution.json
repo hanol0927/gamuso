@@ -11,7 +11,7 @@
       "id": "gamuso-26.1.2",
       "name": "가무소",
       "description": "가무소 (Fabric v0.19.3)",
-      "icon": null,
+      "icon": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/Icon.png",
       "version": "1.0.0",
       "address": "182.216.39.123:20007",
       "minecraftVersion": "26.1.2",
@@ -116,6 +116,26 @@
           }
         },
         {
+          "id": "generated.fabricmod:entity_model_features:3.2.4-26.1-fabric@jar",
+          "name": "Entity_model_features",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 577617,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/fabricmods/required/entity_model_features-3.2.4-26.1-fabric.jar",
+            "MD5": "284d6a82fb26f31343793eb0f1b231ae"
+          }
+        },
+        {
+          "id": "generated.fabricmod:entity_texture_features_26.1:fabric-7.1@jar",
+          "name": "Entity_texture_features_26.1",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 740706,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/fabricmods/required/entity_texture_features_26.1-fabric-7.1.jar",
+            "MD5": "f334249fd9d10d9e8b62c1db141a3c83"
+          }
+        },
+        {
           "id": "dev.tr7zw:entityculling:1.10.2@jar",
           "name": "EntityCulling",
           "type": "FabricMod",
@@ -133,6 +153,16 @@
             "size": 2498064,
             "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/fabricmods/required/fabric-api-0.151.0+26.1.2.jar",
             "MD5": "f0375f3f40da9ad359cb72eb2304d41e"
+          }
+        },
+        {
+          "id": "de.keksuccino:fancymenu:3.9.1@jar",
+          "name": "FancyMenu",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 25764329,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/fabricmods/required/fancymenu_fabric_3.9.1_MC_26.1.1-26.1.2.jar",
+            "MD5": "e0209de1198689489f9e4c3871e5a1d1"
           }
         },
         {
@@ -186,6 +216,16 @@
           }
         },
         {
+          "id": "de.keksuccino:konkrete:1.10.2@jar",
+          "name": "Konkrete",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 809836,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/fabricmods/required/konkrete_fabric_1.10.2_MC_26.1.1.jar",
+            "MD5": "a3f3ed8bd6c2496233064574daf433d7"
+          }
+        },
+        {
           "id": "dev.erudites.mods:koreanify:0.1.6+mc26.1.2@jar",
           "name": "Koreanify",
           "type": "FabricMod",
@@ -193,6 +233,36 @@
             "size": 65539,
             "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/fabricmods/required/koreanify-fabric-0.1.6+mc26.1.2.jar",
             "MD5": "8dbb477b77ba99ea84ecc4ea8c0bed2c"
+          }
+        },
+        {
+          "id": "de.keksuccino:melody:1.0.16@jar",
+          "name": "Melody",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 228922,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/fabricmods/required/melody_fabric_1.0.16_MC_26.1.1.jar",
+            "MD5": "03db93ae03f40d6bba983043737e491b"
+          }
+        },
+        {
+          "id": "org.embeddedt:modernfix:5.27.7-build.1@jar",
+          "name": "ModernFix",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 691023,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/fabricmods/required/modernfix-5.27.7-build.1.jar",
+            "MD5": "605375469d874b31ffe8f013146573be"
+          }
+        },
+        {
+          "id": "com.terraformersmc:modmenu:18.0.0-beta.1@jar",
+          "name": "Mod Menu",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 855297,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/fabricmods/required/modmenu-18.0.0-beta.1.jar",
+            "MD5": "29f02920e93a9b122a2f8addd81aa784"
           }
         },
         {
@@ -206,6 +276,16 @@
           }
         },
         {
+          "id": "generated.fabricmod:placeholder-api:3.0.0+26.1@jar",
+          "name": "Placeholder API",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 254376,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/fabricmods/required/placeholder-api-3.0.0+26.1.jar",
+            "MD5": "28349f7d56cfd8ee62e89a682fdd40c6"
+          }
+        },
+        {
           "id": "generated.fabricmod:reeses-sodium-options:2.0.5+mc26.1.1@jar",
           "name": "Reese's Sodium Options",
           "type": "FabricMod",
@@ -213,6 +293,16 @@
             "size": 103481,
             "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/fabricmods/required/reeses-sodium-options-fabric-2.0.5+mc26.1.1.jar",
             "MD5": "53feacd1108480c905f5af3b0243728c"
+          }
+        },
+        {
+          "id": "kr.hanol:sharedhealthhud:1.0.0@jar",
+          "name": "SharedHealth HUD",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 33847,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/fabricmods/required/sharedhealthhud-1.0.0.jar",
+            "MD5": "1c488b0f6788b5216180a6e782994457"
           }
         },
         {
@@ -236,6 +326,654 @@
           }
         },
         {
+          "id": "com.sonicether.soundphysics:sound_physics_remastered:1.5.1+26.1.2@jar",
+          "name": "Sound Physics Remastered",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 201734,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/fabricmods/required/sound-physics-remastered-fabric-1.5.1+26.1.2.jar",
+            "MD5": "9c081a2d94035174c43c045290d5cdbe"
+          }
+        },
+        {
+          "id": "appleskin.json5",
+          "name": "appleskin.json5",
+          "type": "File",
+          "artifact": {
+            "size": 1218,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/appleskin.json5",
+            "MD5": "57410ad4abdcbc9047c5806b4a6df4c0",
+            "path": "config/appleskin.json5"
+          }
+        },
+        {
+          "id": "entityculling.json",
+          "name": "entityculling.json",
+          "type": "File",
+          "artifact": {
+            "size": 1921,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/entityculling.json",
+            "MD5": "f610aac9e38308d745bfac40fc9f10a0",
+            "path": "config/entityculling.json"
+          }
+        },
+        {
+          "id": "entity_model_features.json",
+          "name": "entity_model_features.json",
+          "type": "File",
+          "artifact": {
+            "size": 1245,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/entity_model_features.json",
+            "MD5": "f8cc8f34575c6e19da7fa2908e96a2eb",
+            "path": "config/entity_model_features.json"
+          }
+        },
+        {
+          "id": "entity_texture_features.json",
+          "name": "entity_texture_features.json",
+          "type": "File",
+          "artifact": {
+            "size": 1421,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/entity_texture_features.json",
+            "MD5": "0c487b43d5f6178f8888d0337c72ecf8",
+            "path": "config/entity_texture_features.json"
+          }
+        },
+        {
+          "id": "etf_warnings.json",
+          "name": "etf_warnings.json",
+          "type": "File",
+          "artifact": {
+            "size": 28,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/etf_warnings.json",
+            "MD5": "b49b5603d2df29fa132f89ec91974572",
+            "path": "config/etf_warnings.json"
+          }
+        },
+        {
+          "id": "0.png",
+          "name": "0.png",
+          "type": "File",
+          "artifact": {
+            "size": 1209995,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/fancymenu/assets/0.png",
+            "MD5": "9de4353d3b0faa1e47a20d682077c184",
+            "path": "config/fancymenu/assets/0.png"
+          }
+        },
+        {
+          "id": "icon.png",
+          "name": "icon.png",
+          "type": "File",
+          "artifact": {
+            "size": 724972,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/fancymenu/assets/icon.png",
+            "MD5": "4c5316587c0f5d06ec9f7260e088fe77",
+            "path": "config/fancymenu/assets/icon.png"
+          }
+        },
+        {
+          "id": "customizablemenus.txt",
+          "name": "customizablemenus.txt",
+          "type": "File",
+          "artifact": {
+            "size": 317,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/fancymenu/customizablemenus.txt",
+            "MD5": "e07c77079f1041e2c9f15b836dcbbc56",
+            "path": "config/fancymenu/customizablemenus.txt"
+          }
+        },
+        {
+          "id": "connect_screen_layout.txt",
+          "name": "connect_screen_layout.txt",
+          "type": "File",
+          "artifact": {
+            "size": 15798,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/fancymenu/customization/connect_screen_layout.txt",
+            "MD5": "f0aaab9bdaca82b3127a1177c7f6e820",
+            "path": "config/fancymenu/customization/connect_screen_layout.txt"
+          }
+        },
+        {
+          "id": "gamusomain.txt",
+          "name": "gamusomain.txt",
+          "type": "File",
+          "artifact": {
+            "size": 47870,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/fancymenu/customization/gamusomain.txt",
+            "MD5": "af96e40eb708bb731f7d0d4e253161ce",
+            "path": "config/fancymenu/customization/gamusomain.txt"
+          }
+        },
+        {
+          "id": "gamusomuliti.txt",
+          "name": "gamusomuliti.txt",
+          "type": "File",
+          "artifact": {
+            "size": 33795,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/fancymenu/customization/gamusomuliti.txt",
+            "MD5": "982262a0a91a127f3ca865d041dbd396",
+            "path": "config/fancymenu/customization/gamusomuliti.txt"
+          }
+        },
+        {
+          "id": "level_loading_screen_layout.txt",
+          "name": "level_loading_screen_layout.txt",
+          "type": "File",
+          "artifact": {
+            "size": 18507,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/fancymenu/customization/level_loading_screen_layout.txt",
+            "MD5": "a0c25ecf951979db03ab7a63b1956da3",
+            "path": "config/fancymenu/customization/level_loading_screen_layout.txt"
+          }
+        },
+        {
+          "id": "custom_gui_screens.txt",
+          "name": "custom_gui_screens.txt",
+          "type": "File",
+          "artifact": {
+            "size": 51,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/fancymenu/custom_gui_screens.txt",
+            "MD5": "106e52948415f0879c53304f50783b28",
+            "path": "config/fancymenu/custom_gui_screens.txt"
+          }
+        },
+        {
+          "id": "element_layer_control.lewidget",
+          "name": "element_layer_control.lewidget",
+          "type": "File",
+          "artifact": {
+            "size": 198,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
+            "MD5": "43a5ab1a30249caf7dafc2f7ad4b0ed9",
+            "path": "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
+          }
+        },
+        {
+          "id": "legacy_checklist.txt",
+          "name": "legacy_checklist.txt",
+          "type": "File",
+          "artifact": {
+            "size": 42,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/fancymenu/legacy_checklist.txt",
+            "MD5": "bc03e01c4f1bf1e24e9b86591baa512b",
+            "path": "config/fancymenu/legacy_checklist.txt"
+          }
+        },
+        {
+          "id": "options.txt",
+          "name": "options.txt",
+          "type": "File",
+          "artifact": {
+            "size": 4444,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/fancymenu/options.txt",
+            "MD5": "3705098e831077cf0fc940481f3dbc18",
+            "path": "config/fancymenu/options.txt"
+          }
+        },
+        {
+          "id": "cherry_blossom.json",
+          "name": "cherry_blossom.json",
+          "type": "File",
+          "artifact": {
+            "size": 9349,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/fancymenu/ui_themes/cherry_blossom.json",
+            "MD5": "90e358ee1c6bbd1d17bbcdad0a504f3d",
+            "path": "config/fancymenu/ui_themes/cherry_blossom.json"
+          }
+        },
+        {
+          "id": "cozy_campfire.json",
+          "name": "cozy_campfire.json",
+          "type": "File",
+          "artifact": {
+            "size": 9347,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/fancymenu/ui_themes/cozy_campfire.json",
+            "MD5": "02b0cd78a482dbd7ec793e123f4c007b",
+            "path": "config/fancymenu/ui_themes/cozy_campfire.json"
+          }
+        },
+        {
+          "id": "dark.json",
+          "name": "dark.json",
+          "type": "File",
+          "artifact": {
+            "size": 9329,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/fancymenu/ui_themes/dark.json",
+            "MD5": "cbf30e731636c918d598f1ad9b0ea371",
+            "path": "config/fancymenu/ui_themes/dark.json"
+          }
+        },
+        {
+          "id": "dark_high_contrast.json",
+          "name": "dark_high_contrast.json",
+          "type": "File",
+          "artifact": {
+            "size": 9359,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/fancymenu/ui_themes/dark_high_contrast.json",
+            "MD5": "4b532a7a5c5ecd839e55a3c083c8bca3",
+            "path": "config/fancymenu/ui_themes/dark_high_contrast.json"
+          }
+        },
+        {
+          "id": "light.json",
+          "name": "light.json",
+          "type": "File",
+          "artifact": {
+            "size": 9331,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/fancymenu/ui_themes/light.json",
+            "MD5": "f3980d6eed1064c36d794d7b1030fd06",
+            "path": "config/fancymenu/ui_themes/light.json"
+          }
+        },
+        {
+          "id": "light_high_contrast.json",
+          "name": "light_high_contrast.json",
+          "type": "File",
+          "artifact": {
+            "size": 9361,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/fancymenu/ui_themes/light_high_contrast.json",
+            "MD5": "700ff9cd0e95ac2234e0494af729226a",
+            "path": "config/fancymenu/ui_themes/light_high_contrast.json"
+          }
+        },
+        {
+          "id": "pumpkin_soup.json",
+          "name": "pumpkin_soup.json",
+          "type": "File",
+          "artifact": {
+            "size": 9345,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/fancymenu/ui_themes/pumpkin_soup.json",
+            "MD5": "d322c4bde872420ddeb2eaa124d0f16a",
+            "path": "config/fancymenu/ui_themes/pumpkin_soup.json"
+          }
+        },
+        {
+          "id": "purple_void.json",
+          "name": "purple_void.json",
+          "type": "File",
+          "artifact": {
+            "size": 9343,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/fancymenu/ui_themes/purple_void.json",
+            "MD5": "79df3b7ab7a74d55e3f5bb70cd996dea",
+            "path": "config/fancymenu/ui_themes/purple_void.json"
+          }
+        },
+        {
+          "id": "spooky_season.json",
+          "name": "spooky_season.json",
+          "type": "File",
+          "artifact": {
+            "size": 9347,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/fancymenu/ui_themes/spooky_season.json",
+            "MD5": "c45cc6e6bd9c4a296227e764dcf1e953",
+            "path": "config/fancymenu/ui_themes/spooky_season.json"
+          }
+        },
+        {
+          "id": "user_variables.db",
+          "name": "user_variables.db",
+          "type": "File",
+          "artifact": {
+            "size": 23,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/fancymenu/user_variables.db",
+            "MD5": "458e4f3f673e3fea22fb92bf76fcf912",
+            "path": "config/fancymenu/user_variables.db"
+          }
+        },
+        {
+          "id": "ferritecore.mixin.properties",
+          "name": "ferritecore.mixin.properties",
+          "type": "File",
+          "artifact": {
+            "size": 815,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/ferritecore.mixin.properties",
+            "MD5": "d8fbc071aa2480c358ddc5636fb1d8e1",
+            "path": "config/ferritecore.mixin.properties"
+          }
+        },
+        {
+          "id": "iris-excluded.json",
+          "name": "iris-excluded.json",
+          "type": "File",
+          "artifact": {
+            "size": 31,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/iris-excluded.json",
+            "MD5": "670592b1394f12ab96d8432f14ac8dd9",
+            "path": "config/iris-excluded.json"
+          }
+        },
+        {
+          "id": "iris.properties",
+          "name": "iris.properties",
+          "type": "File",
+          "artifact": {
+            "size": 281,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/iris.properties",
+            "MD5": "f8bc79e65644d32c837ae8763a23c6b1",
+            "path": "config/iris.properties"
+          }
+        },
+        {
+          "id": "hide-blocks.json",
+          "name": "hide-blocks.json",
+          "type": "File",
+          "artifact": {
+            "size": 173,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/jade/hide-blocks.json",
+            "MD5": "c0f50dbe699bfb493511417b9480039b",
+            "path": "config/jade/hide-blocks.json"
+          }
+        },
+        {
+          "id": "hide-entities.json",
+          "name": "hide-entities.json",
+          "type": "File",
+          "artifact": {
+            "size": 267,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/jade/hide-entities.json",
+            "MD5": "df16b378c5569287a25c3919f2e8c886",
+            "path": "config/jade/hide-entities.json"
+          }
+        },
+        {
+          "id": "hide-mob-effects.json",
+          "name": "hide-mob-effects.json",
+          "type": "File",
+          "artifact": {
+            "size": 156,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/jade/hide-mob-effects.json",
+            "MD5": "ae2133d91d8cc3ac69ed1ae63bb533a3",
+            "path": "config/jade/hide-mob-effects.json"
+          }
+        },
+        {
+          "id": "jade.json",
+          "name": "jade.json",
+          "type": "File",
+          "artifact": {
+            "size": 3641,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/jade/jade.json",
+            "MD5": "4041e264dc11312584c964b413cd138a",
+            "path": "config/jade/jade.json"
+          }
+        },
+        {
+          "id": "jade.json",
+          "name": "jade.json",
+          "type": "File",
+          "artifact": {
+            "size": 3421,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/jade/profiles/1/jade.json",
+            "MD5": "06e86927e358fe1ce077dcc1d0580b8a",
+            "path": "config/jade/profiles/1/jade.json"
+          }
+        },
+        {
+          "id": "jade.json",
+          "name": "jade.json",
+          "type": "File",
+          "artifact": {
+            "size": 3430,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/jade/profiles/2/jade.json",
+            "MD5": "8a838533322234fa68b76e673a6e597e",
+            "path": "config/jade/profiles/2/jade.json"
+          }
+        },
+        {
+          "id": "jade.json",
+          "name": "jade.json",
+          "type": "File",
+          "artifact": {
+            "size": 3373,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/jade/profiles/3/jade.json",
+            "MD5": "b600935553a0218d977c4fa50c3eecd7",
+            "path": "config/jade/profiles/3/jade.json"
+          }
+        },
+        {
+          "id": "sort-order.json",
+          "name": "sort-order.json",
+          "type": "File",
+          "artifact": {
+            "size": 2101,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/jade/sort-order.json",
+            "MD5": "2067b01836f1349d55513a78b9b3e07a",
+            "path": "config/jade/sort-order.json"
+          }
+        },
+        {
+          "id": "koreanify.json5",
+          "name": "koreanify.json5",
+          "type": "File",
+          "artifact": {
+            "size": 775,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/koreanify.json5",
+            "MD5": "23ef1c77c55d5e75041d0c344bd22db4",
+            "path": "config/koreanify.json5"
+          }
+        },
+        {
+          "id": "modernfix-mixins.properties",
+          "name": "modernfix-mixins.properties",
+          "type": "File",
+          "artifact": {
+            "size": 4171,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/modernfix-mixins.properties",
+            "MD5": "05369332e02f878861e58175007e9d30",
+            "path": "config/modernfix-mixins.properties"
+          }
+        },
+        {
+          "id": "MouseTweaks.cfg",
+          "name": "MouseTweaks.cfg",
+          "type": "File",
+          "artifact": {
+            "size": 135,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/MouseTweaks.cfg",
+            "MD5": "ff577ca09e989c07c056c7cdff465be3",
+            "path": "config/MouseTweaks.cfg"
+          }
+        },
+        {
+          "id": "sharedhealthhud.json",
+          "name": "sharedhealthhud.json",
+          "type": "File",
+          "artifact": {
+            "size": 203,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/sharedhealthhud.json",
+            "MD5": "f324503546b48a2d132ae8babaf5978a",
+            "path": "config/sharedhealthhud.json"
+          }
+        },
+        {
+          "id": "occlusion.properties",
+          "name": "occlusion.properties",
+          "type": "File",
+          "artifact": {
+            "size": 4831,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/sound_physics_remastered/occlusion.properties",
+            "MD5": "65630e0f012205fc8b074e2f90ff89c2",
+            "path": "config/sound_physics_remastered/occlusion.properties"
+          }
+        },
+        {
+          "id": "reflectivity.properties",
+          "name": "reflectivity.properties",
+          "type": "File",
+          "artifact": {
+            "size": 4713,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/sound_physics_remastered/reflectivity.properties",
+            "MD5": "a96fdc43367fe049dff56acbf204a79d",
+            "path": "config/sound_physics_remastered/reflectivity.properties"
+          }
+        },
+        {
+          "id": "soundphysics.properties",
+          "name": "soundphysics.properties",
+          "type": "File",
+          "artifact": {
+            "size": 5104,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/sound_physics_remastered/soundphysics.properties",
+            "MD5": "1f6041a6026f08f1d6088437da611263",
+            "path": "config/sound_physics_remastered/soundphysics.properties"
+          }
+        },
+        {
+          "id": "sound_rates.properties",
+          "name": "sound_rates.properties",
+          "type": "File",
+          "artifact": {
+            "size": 74386,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/config/sound_physics_remastered/sound_rates.properties",
+            "MD5": "b39349c9e30600b6ed7ce1ea2a7cf65e",
+            "path": "config/sound_physics_remastered/sound_rates.properties"
+          }
+        },
+        {
+          "id": "action_favorites.json",
+          "name": "action_favorites.json",
+          "type": "File",
+          "artifact": {
+            "size": 0,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/fancymenu_data/action_favorites.json",
+            "MD5": "d41d8cd98f00b204e9800998ecf8427e",
+            "path": "fancymenu_data/action_favorites.json"
+          }
+        },
+        {
+          "id": "browser_audio_settings.json",
+          "name": "browser_audio_settings.json",
+          "type": "File",
+          "artifact": {
+            "size": 0,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/fancymenu_data/browser_audio_settings.json",
+            "MD5": "d41d8cd98f00b204e9800998ecf8427e",
+            "path": "fancymenu_data/browser_audio_settings.json"
+          }
+        },
+        {
+          "id": "browser_video_settings.json",
+          "name": "browser_video_settings.json",
+          "type": "File",
+          "artifact": {
+            "size": 0,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/fancymenu_data/browser_video_settings.json",
+            "MD5": "d41d8cd98f00b204e9800998ecf8427e",
+            "path": "fancymenu_data/browser_video_settings.json"
+          }
+        },
+        {
+          "id": "buddy_leveling_MGNkMjZmODEtYzQ3Yy00ZjQxLTllZTgtNGNkMTUwMGJmNTRmLTE3ODE0NjQ0NjAzNDQ.json",
+          "name": "buddy_leveling_MGNkMjZmODEtYzQ3Yy00ZjQxLTllZTgtNGNkMTUwMGJmNTRmLTE3ODE0NjQ0NjAzNDQ.json",
+          "type": "File",
+          "artifact": {
+            "size": 1619,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/fancymenu_data/buddy/buddy_leveling_MGNkMjZmODEtYzQ3Yy00ZjQxLTllZTgtNGNkMTUwMGJmNTRmLTE3ODE0NjQ0NjAzNDQ.json",
+            "MD5": "e04a398b8ea5086f2c2d1287cdf72ffa",
+            "path": "fancymenu_data/buddy/buddy_leveling_MGNkMjZmODEtYzQ3Yy00ZjQxLTllZTgtNGNkMTUwMGJmNTRmLTE3ODE0NjQ0NjAzNDQ.json"
+          }
+        },
+        {
+          "id": "buddy_leveling_MjY3MmMwM2ItYTMwYi00NjZjLTk2ODgtY2M4NTczOTJiNTE4LTE3ODE0NjUyODgyOTM.json",
+          "name": "buddy_leveling_MjY3MmMwM2ItYTMwYi00NjZjLTk2ODgtY2M4NTczOTJiNTE4LTE3ODE0NjUyODgyOTM.json",
+          "type": "File",
+          "artifact": {
+            "size": 1619,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/fancymenu_data/buddy/buddy_leveling_MjY3MmMwM2ItYTMwYi00NjZjLTk2ODgtY2M4NTczOTJiNTE4LTE3ODE0NjUyODgyOTM.json",
+            "MD5": "e04a398b8ea5086f2c2d1287cdf72ffa",
+            "path": "fancymenu_data/buddy/buddy_leveling_MjY3MmMwM2ItYTMwYi00NjZjLTk2ODgtY2M4NTczOTJiNTE4LTE3ODE0NjUyODgyOTM.json"
+          }
+        },
+        {
+          "id": "buddy_leveling_NjRkNGI5MWMtNzNjZC00ZTA5LWJjZDMtOTQxMDZjZDRkMTZjLTE3ODE0NjIzMzA0NzM.json",
+          "name": "buddy_leveling_NjRkNGI5MWMtNzNjZC00ZTA5LWJjZDMtOTQxMDZjZDRkMTZjLTE3ODE0NjIzMzA0NzM.json",
+          "type": "File",
+          "artifact": {
+            "size": 1619,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/fancymenu_data/buddy/buddy_leveling_NjRkNGI5MWMtNzNjZC00ZTA5LWJjZDMtOTQxMDZjZDRkMTZjLTE3ODE0NjIzMzA0NzM.json",
+            "MD5": "e04a398b8ea5086f2c2d1287cdf72ffa",
+            "path": "fancymenu_data/buddy/buddy_leveling_NjRkNGI5MWMtNzNjZC00ZTA5LWJjZDMtOTQxMDZjZDRkMTZjLTE3ODE0NjIzMzA0NzM.json"
+          }
+        },
+        {
+          "id": "buddy_leveling_ZWQxMTc2YjMtOWY2NC00MjUyLWI0MzgtZDVjNzc2Y2YyNGZlLTE3ODE0NjUxNzA2NjI.json",
+          "name": "buddy_leveling_ZWQxMTc2YjMtOWY2NC00MjUyLWI0MzgtZDVjNzc2Y2YyNGZlLTE3ODE0NjUxNzA2NjI.json",
+          "type": "File",
+          "artifact": {
+            "size": 1619,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/fancymenu_data/buddy/buddy_leveling_ZWQxMTc2YjMtOWY2NC00MjUyLWI0MzgtZDVjNzc2Y2YyNGZlLTE3ODE0NjUxNzA2NjI.json",
+            "MD5": "e04a398b8ea5086f2c2d1287cdf72ffa",
+            "path": "fancymenu_data/buddy/buddy_leveling_ZWQxMTc2YjMtOWY2NC00MjUyLWI0MzgtZDVjNzc2Y2YyNGZlLTE3ODE0NjUxNzA2NjI.json"
+          }
+        },
+        {
+          "id": "buddy_save_MGNkMjZmODEtYzQ3Yy00ZjQxLTllZTgtNGNkMTUwMGJmNTRmLTE3ODE0NjQ0NjAzNDQ.json",
+          "name": "buddy_save_MGNkMjZmODEtYzQ3Yy00ZjQxLTllZTgtNGNkMTUwMGJmNTRmLTE3ODE0NjQ0NjAzNDQ.json",
+          "type": "File",
+          "artifact": {
+            "size": 380,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/fancymenu_data/buddy/buddy_save_MGNkMjZmODEtYzQ3Yy00ZjQxLTllZTgtNGNkMTUwMGJmNTRmLTE3ODE0NjQ0NjAzNDQ.json",
+            "MD5": "48c834798900543264210789130633e1",
+            "path": "fancymenu_data/buddy/buddy_save_MGNkMjZmODEtYzQ3Yy00ZjQxLTllZTgtNGNkMTUwMGJmNTRmLTE3ODE0NjQ0NjAzNDQ.json"
+          }
+        },
+        {
+          "id": "buddy_save_MjY3MmMwM2ItYTMwYi00NjZjLTk2ODgtY2M4NTczOTJiNTE4LTE3ODE0NjUyODgyOTM.json",
+          "name": "buddy_save_MjY3MmMwM2ItYTMwYi00NjZjLTk2ODgtY2M4NTczOTJiNTE4LTE3ODE0NjUyODgyOTM.json",
+          "type": "File",
+          "artifact": {
+            "size": 380,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/fancymenu_data/buddy/buddy_save_MjY3MmMwM2ItYTMwYi00NjZjLTk2ODgtY2M4NTczOTJiNTE4LTE3ODE0NjUyODgyOTM.json",
+            "MD5": "48c834798900543264210789130633e1",
+            "path": "fancymenu_data/buddy/buddy_save_MjY3MmMwM2ItYTMwYi00NjZjLTk2ODgtY2M4NTczOTJiNTE4LTE3ODE0NjUyODgyOTM.json"
+          }
+        },
+        {
+          "id": "buddy_save_NjRkNGI5MWMtNzNjZC00ZTA5LWJjZDMtOTQxMDZjZDRkMTZjLTE3ODE0NjIzMzA0NzM.json",
+          "name": "buddy_save_NjRkNGI5MWMtNzNjZC00ZTA5LWJjZDMtOTQxMDZjZDRkMTZjLTE3ODE0NjIzMzA0NzM.json",
+          "type": "File",
+          "artifact": {
+            "size": 380,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/fancymenu_data/buddy/buddy_save_NjRkNGI5MWMtNzNjZC00ZTA5LWJjZDMtOTQxMDZjZDRkMTZjLTE3ODE0NjIzMzA0NzM.json",
+            "MD5": "13bd7be87c9964c40606c1f67875b3d1",
+            "path": "fancymenu_data/buddy/buddy_save_NjRkNGI5MWMtNzNjZC00ZTA5LWJjZDMtOTQxMDZjZDRkMTZjLTE3ODE0NjIzMzA0NzM.json"
+          }
+        },
+        {
+          "id": "buddy_save_ZWQxMTc2YjMtOWY2NC00MjUyLWI0MzgtZDVjNzc2Y2YyNGZlLTE3ODE0NjUxNzA2NjI.json",
+          "name": "buddy_save_ZWQxMTc2YjMtOWY2NC00MjUyLWI0MzgtZDVjNzc2Y2YyNGZlLTE3ODE0NjUxNzA2NjI.json",
+          "type": "File",
+          "artifact": {
+            "size": 380,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/fancymenu_data/buddy/buddy_save_ZWQxMTc2YjMtOWY2NC00MjUyLWI0MzgtZDVjNzc2Y2YyNGZlLTE3ODE0NjUxNzA2NjI.json",
+            "MD5": "48c834798900543264210789130633e1",
+            "path": "fancymenu_data/buddy/buddy_save_ZWQxMTc2YjMtOWY2NC00MjUyLWI0MzgtZDVjNzc2Y2YyNGZlLTE3ODE0NjUxNzA2NjI.json"
+          }
+        },
+        {
+          "id": "default_scale_set.fm",
+          "name": "default_scale_set.fm",
+          "type": "File",
+          "artifact": {
+            "size": 37,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/fancymenu_data/default_scale_set.fm",
+            "MD5": "1041ecb347d0e7b5214ac003fbb56cb1",
+            "path": "fancymenu_data/default_scale_set.fm"
+          }
+        },
+        {
+          "id": "last_world.fmdata",
+          "name": "last_world.fmdata",
+          "type": "File",
+          "artifact": {
+            "size": 84,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/fancymenu_data/last_world.fmdata",
+            "MD5": "e010889f9e28541b6cb421e60f3d7f0e",
+            "path": "fancymenu_data/last_world.fmdata"
+          }
+        },
+        {
           "id": "options.txt",
           "name": "options.txt",
           "type": "File",
@@ -247,13 +985,123 @@
           }
         },
         {
+          "id": "Better Lanterns v1.3.2 - 26.1.zip",
+          "name": "Better Lanterns v1.3.2 - 26.1.zip",
+          "type": "File",
+          "artifact": {
+            "size": 72588,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/resourcepacks/Better%20Lanterns%20v1.3.2%20-%2026.1.zip",
+            "MD5": "714f777d397fb9127702c7d24c9003b4",
+            "path": "resourcepacks/Better Lanterns v1.3.2 - 26.1.zip"
+          }
+        },
+        {
+          "id": "Dramatic Skys Demo 1.5.3.36.4.zip",
+          "name": "Dramatic Skys Demo 1.5.3.36.4.zip",
+          "type": "File",
+          "artifact": {
+            "size": 13912171,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/resourcepacks/Dramatic%20Skys%20Demo%201.5.3.36.4.zip",
+            "MD5": "498d1225ac0fff87df32cfa1e0a7afa2",
+            "path": "resourcepacks/Dramatic Skys Demo 1.5.3.36.4.zip"
+          }
+        },
+        {
+          "id": "Enchantment Glows v1.10.zip",
+          "name": "Enchantment Glows v1.10.zip",
+          "type": "File",
+          "artifact": {
+            "size": 1752247,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/resourcepacks/Enchantment%20Glows%20v1.10.zip",
+            "MD5": "c0c7ca43ae2a77ed6288c23bf5f1d3b3",
+            "path": "resourcepacks/Enchantment Glows v1.10.zip"
+          }
+        },
+        {
+          "id": "FA+All_Extensions-v1.9.1.zip",
+          "name": "FA+All_Extensions-v1.9.1.zip",
+          "type": "File",
+          "artifact": {
+            "size": 380632,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/resourcepacks/FA+All_Extensions-v1.9.1.zip",
+            "MD5": "b3b7416cfddf83752f191a11118d635c",
+            "path": "resourcepacks/FA+All_Extensions-v1.9.1.zip"
+          }
+        },
+        {
+          "id": "FA+Details-v2.3.zip",
+          "name": "FA+Details-v2.3.zip",
+          "type": "File",
+          "artifact": {
+            "size": 250407,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/resourcepacks/FA+Details-v2.3.zip",
+            "MD5": "126e6d7d5f935586b09cdad3496165f7",
+            "path": "resourcepacks/FA+Details-v2.3.zip"
+          }
+        },
+        {
+          "id": "Fancy Crops v1.3.zip",
+          "name": "Fancy Crops v1.3.zip",
+          "type": "File",
+          "artifact": {
+            "size": 92779,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/resourcepacks/Fancy%20Crops%20v1.3.zip",
+            "MD5": "7d8cdffc76437c501c32232588b37ae2",
+            "path": "resourcepacks/Fancy Crops v1.3.zip"
+          }
+        },
+        {
+          "id": "FreshAnimations_v1.10.5.zip",
+          "name": "FreshAnimations_v1.10.5.zip",
+          "type": "File",
+          "artifact": {
+            "size": 645816,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/resourcepacks/FreshAnimations_v1.10.5.zip",
+            "MD5": "1173945176e7428dd373f5194338ef34",
+            "path": "resourcepacks/FreshAnimations_v1.10.5.zip"
+          }
+        },
+        {
+          "id": "sbfont.zip",
+          "name": "sbfont.zip",
+          "type": "File",
+          "artifact": {
+            "size": 207646,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/resourcepacks/sbfont.zip",
+            "MD5": "4bde3be078c2e0be262d52e38972d401",
+            "path": "resourcepacks/sbfont.zip"
+          }
+        },
+        {
+          "id": "Unique Dark - Lite - 1.20.2-26.x.zip",
+          "name": "Unique Dark - Lite - 1.20.2-26.x.zip",
+          "type": "File",
+          "artifact": {
+            "size": 9509822,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/resourcepacks/Unique%20Dark%20-%20Lite%20-%201.20.2-26.x.zip",
+            "MD5": "f5d82c14ac93bdd14732235cd54d0664",
+            "path": "resourcepacks/Unique Dark - Lite - 1.20.2-26.x.zip"
+          }
+        },
+        {
+          "id": "[1.6] Enhanced Boss Bars.zip",
+          "name": "[1.6] Enhanced Boss Bars.zip",
+          "type": "File",
+          "artifact": {
+            "size": 123248,
+            "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/resourcepacks/[1.6]%20Enhanced%20Boss%20Bars.zip",
+            "MD5": "44edc59a09a6d12757e8df5f34b27011",
+            "path": "resourcepacks/[1.6] Enhanced Boss Bars.zip"
+          }
+        },
+        {
           "id": "servers.dat",
           "name": "servers.dat",
           "type": "File",
           "artifact": {
-            "size": 75,
+            "size": 199,
             "url": "https://hanol0927.github.io/gamuso/servers/gamuso-26.1.2/files/servers.dat",
-            "MD5": "d571442de219864fbc4e85fbb662f11a",
+            "MD5": "b9372ca632d13f12425bcd889b529003",
             "path": "servers.dat"
           }
         },
